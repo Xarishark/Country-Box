@@ -21,11 +21,7 @@
       ],
       "saves": [
         "{data}/games/dkcrhd/profile",
-        "{data}/games/dkcrhd/mp4.ini",
-        "{local}/country-box/games/dkcrhd/profile",
-        "{local}/country-box/games/dkcrhd/mp4.ini",
-        "{install}/../Country-Box-data/games/dkcrhd/profile",
-        "{install}/../Country-Box-data/games/dkcrhd/mp4.ini"
+        "{data}/games/dkcrhd/mp4.ini"
       ]
     },
     {
@@ -37,11 +33,7 @@
       ],
       "saves": [
         "{data}/games/dkctf/profile",
-        "{data}/games/dkctf/mp4.ini",
-        "{local}/country-box/games/dkctf/profile",
-        "{local}/country-box/games/dkctf/mp4.ini",
-        "{install}/../Country-Box-data/games/dkctf/profile",
-        "{install}/../Country-Box-data/games/dkctf/mp4.ini"
+        "{data}/games/dkctf/mp4.ini"
       ]
     }
   ],
@@ -72,22 +64,6 @@
       "format": "ini",
       "file": [
         {
-          "path": "{data}/games/dkcrhd/mp4.ini",
-          "if": "{data}/.country-box-data-copied"
-        },
-        {
-          "path": "{install}/../Country-Box-data/games/dkcrhd/mp4.ini",
-          "if": "{install}/../Country-Box-data/games"
-        },
-        {
-          "path": "{data}/games/dkcrhd/mp4.ini",
-          "if": "{data}/games"
-        },
-        {
-          "path": "{local}/country-box/games/dkcrhd/mp4.ini",
-          "if": "{local}/country-box/games"
-        },
-        {
           "path": "{data}/games/dkcrhd/mp4.ini"
         }
       ]
@@ -96,22 +72,6 @@
       "id": "dkctf",
       "format": "ini",
       "file": [
-        {
-          "path": "{data}/games/dkctf/mp4.ini",
-          "if": "{data}/.country-box-data-copied"
-        },
-        {
-          "path": "{install}/../Country-Box-data/games/dkctf/mp4.ini",
-          "if": "{install}/../Country-Box-data/games"
-        },
-        {
-          "path": "{data}/games/dkctf/mp4.ini",
-          "if": "{data}/games"
-        },
-        {
-          "path": "{local}/country-box/games/dkctf/mp4.ini",
-          "if": "{local}/country-box/games"
-        },
         {
           "path": "{data}/games/dkctf/mp4.ini"
         }
@@ -419,42 +379,10 @@
   "folders": {
     "saves": [
       {
-        "path": "{data}/games",
-        "if": "{data}/.country-box-data-copied"
-      },
-      {
-        "path": "{install}/../Country-Box-data/games",
-        "if": "{install}/../Country-Box-data/games"
-      },
-      {
-        "path": "{data}/games",
-        "if": "{data}/games"
-      },
-      {
-        "path": "{local}/country-box/games",
-        "if": "{local}/country-box/games"
-      },
-      {
         "path": "{data}/games"
       }
     ],
     "logs": [
-      {
-        "path": "{data}/logs",
-        "if": "{data}/.country-box-data-copied"
-      },
-      {
-        "path": "{install}/../Country-Box-data/logs",
-        "if": "{install}/../Country-Box-data/logs"
-      },
-      {
-        "path": "{data}/logs",
-        "if": "{data}/logs"
-      },
-      {
-        "path": "{local}/country-box/logs",
-        "if": "{local}/country-box/logs"
-      },
       {
         "path": "{data}/logs"
       }
